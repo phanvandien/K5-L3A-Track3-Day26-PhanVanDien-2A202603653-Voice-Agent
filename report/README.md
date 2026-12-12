@@ -2,9 +2,9 @@
 
 ## Người nộp
 
-- Họ tên và MSSV (hoặc tên nhóm):
-- Lớp (L3A / L3B):
-- Domain đã chọn:
+- Họ tên và MSSV (hoặc tên nhóm): Phan Van Dien - 2A202603653
+- Lớp (L3A / L3B): L3A
+- Domain đã chọn: Quy chế học vụ đại học (Thông tư 08/2021/TT-BGDĐT)
 
 ## Video demo
 
@@ -17,6 +17,6 @@ Link video: <dán link Google Drive vào đây>
 
 | Công cụ | Dùng cho phần nào |
 | --- | --- |
-| | |
+| Claude Code (Claude Opus 5.5) | Soạn nháp `knowledge/faq.md` và `eval/questions.json`, viết `scripts/ttfb_summary.py`, điền phần không cần số đo trong `ARCHITECTURE.md` và `docs/EVALUATION.md`. Số liệu latency, transcript và video do tôi tự đo và quay. |
 
 Không dùng AI thì ghi "Không sử dụng".
